@@ -1,0 +1,50 @@
+[
+    {
+        "Id":"BestSales1",
+        "image": "/images/best-sell1.webp",
+        "title": "SoundBox Pro Portable",
+        "price":"$29,51",
+        "lessprice":"",
+        "review" : "(5k)",
+        "ctg" : "Computer & Gaming",
+        "sold" :"18/35",
+        "sale":"New"
+    },
+
+        {
+        "Id":"BestSales2",
+        "image": "/images/best-sell2.webp",
+        "title": "Polk Audio T30 Speaker",
+        "price":"$20.99",
+        "lessprice":"$18.99",
+        "review" : "(10k)",
+        "ctg" : "Accessories",
+        "sold" :"18/35",
+        "sale":"50%"
+    },
+
+        {
+        "Id":"BestSales3",
+        "image": "/images/short-product-img2.webp",
+        "title": "Taylor Farms Broccoli Florets Vegetables",
+        "price":"$20.48",
+        "lessprice":"$32.21",
+        "review" : "(9k)",
+        "ctg" : "Home Appliances",
+        "sold" :"18/35",
+        "sale":"30%"
+    },
+
+        {
+        "Id":"BestSales4",
+        "image": "/images/best-sell4.webp",
+        "title": "Taylor Farms Broccoli Florets Fruits",
+        "price":"$30.48",
+        "lessprice":"$50.21",
+        "review" : "(5k)",
+        "ctg" : "Computer & Gaming",
+        "sold" :"18/35"
+    }
+
+
+]

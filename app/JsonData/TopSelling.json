@@ -1,0 +1,132 @@
+[
+    {
+        "Id":"TopSelling1",
+        "image": "/images/product-img1.webp",
+        "title": "Speak 710 Portable Speaker for Music and Calls",
+        "price":"$471.48",
+        "lessprice":"$904.21",
+        "review" : "(17k)",
+        "sold" :"18/35" 
+
+    },
+
+        {
+        "Id":"TopSelling2",
+        "image": "/images/product-img2.webp",
+        "title": "Rustic Granite Gloves Robot Vacuum ZUSG4041 1600W",
+        "price":"$336.51",
+        "review" : "(10k)",
+        "sold" :"22/40",
+        "sale":"50%"
+    },
+
+        {
+        "Id":"TopSelling3",
+        "image": "/images/product-img3.webp",
+        "title": "Blender Combo with Single Serve Cups",
+        "price":"$788.31 ",
+        "lessprice":"",
+        "review" : "(9k)",
+        "sold" :"18/35",
+        "sale":"New"
+    },
+
+    {
+        "Id":"TopSelling4",
+        "image": "/images/product-img4.webp",
+        "title": "Foot Portable Mini Washing Machine, White",
+        "price":"$958.52",
+        "lessprice":"",
+        "review" : "(5k)",
+        "sold" :"15/25",
+        "sale":"New"
+    },
+
+    {
+        "Id":"TopSelling5",
+        "image": "/images/product-img5.webp",
+        "title": "5G Unlocked Cell Phone 6.6″ Prism",
+        "price":"$471.48",
+        "lessprice":"$904.21",
+        "review" : "(1k)",
+        "sold" :"18/35",
+        "sale":"50%"
+    },
+
+    {
+        "Id":"TopSelling6",
+        "image": "/images/product-img6.webp",
+        "title": "Microwave oven With Display / Silver Handle",
+        "price":"$275.14",
+        "lessprice":"$762.04",
+        "review" : "(12k)",
+        "sold" :"24/40"
+    },
+
+    {
+        "Id":"TopSelling7",
+        "image": "/images/product-img7.webp",
+        "title": "4G LTE Unlocked Cell Phone 6.5″ Black 32GB",
+        "price":"$39.09",
+        "lessprice":"$52.22",
+        "review" : "(1k)",
+        "sold" :"30/50",
+        "sale":"50%"
+    },
+
+    {
+        "Id":"TopSelling8",
+        "image": "/images/product-img8.webp",
+        "title": "17.3″ HD+ Touchscreen, Intel Core i7-1165G7 Processor",
+        "price":"$512.72",
+        "lessprice":"",
+        "review" : "(1k)",
+        "sold" :"12/20",
+        "sale":"New"
+        
+    },
+
+    {
+        "Id":"TopSelling9",
+        "image": "/images/product-img9.webp",
+        "title": "12,000 BTU Air Conditioner with Remote Control",
+        "price":"$336.53",
+        "lessprice":"",
+        "review" : "(1k)",
+        "sold" :"14/28",
+        "sale":"50%"
+    },
+
+    {
+        "Id":"TopSelling10",
+        "image": "/images/product-img10.webp",
+        "title": "M515 Thin and Light Laptop 16GB DDR4 RAM",
+        "price":"$100",
+        "lessprice":"$250",
+        "review" : "(1k)",
+        "sold" :"18/35",
+        "sale":"12%"
+    },
+
+    {
+        "Id":"TopSelling11",
+        "image": "/images/product-img11.webp",
+        "title": "Edifier H840 Audiophile",
+        "price":"$21.51",
+        "lessprice":"$23.90",
+        "review" : "(11k)",
+        "sold" :"18/35",
+        "sale":"50%"
+    },
+
+    {
+        "Id":"TopSelling12",
+        "image": "/images/short-product-img5.webp",
+        "title": "Wireless Stereo Speaker",
+        "price":"$25.50",
+        "lessprice":"$100.99",
+        "review" : "(1k)",
+        "sold" :"18/25",
+        "sale":"30%"
+    }
+]

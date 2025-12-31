@@ -1,0 +1,197 @@
+
+
+{
+  "Featured": [
+    {
+        "Id":"shortProduct1",
+        "image": "/images/short-product-img1.webp",
+        "title": "Edifier H840 Audiophile",
+        "price":"$471.48",
+        "lessprice":"$904.21",
+        "review" : "(5k)",
+        "rate":"4.8"
+    },
+    {
+        "Id":"BestSales3",
+        "image": "/images/short-product-img2.webp",
+        "title": "SoundBox Pro Portable",
+        "price":"$21.51",
+        "lessprice":"$23.90",
+        "review" : "(15k)",
+        "rate":"4.9"
+    },
+
+    {
+        "Id":"shortProduct3",
+        "image": "/images/short-product-img3.webp",
+        "title": "Naham WiFi HD 1080P",
+        "price":"$21.51",
+        "lessprice":"",
+        "review" : "(12k)",
+        "rate":"4.8"
+    },
+
+    {
+        "Id":"shortProduct4",
+        "image": "/images/short-product-img4.webp",
+        "title": "Madden by Steve Madden",
+        "price":"$40.51",
+        "lessprice":"$904.21",
+        "review" : "(13k)",
+        "rate":"5"
+    },
+
+    {
+        "Id":"shortProduct5",
+        "image": "/images/short-product-img5.webp",
+        "title": "Wireless Stereo Speaker",
+        "price":"$21.51",
+        "lessprice":"$23.99",
+        "review" : "(5k)",
+        "rate":"4.8"
+    }
+  ],
+
+  "TopSelling": [
+    {
+        "Id":"TopSelling1",
+        "image": "/images/product-img1.webp",
+        "title": "Speak 710 Portable Speaker for Music and Calls",
+        "price":"$471.48",
+        "lessprice":"$904.21",
+        "review" : "(8k)",
+        "rate":"6.3"
+    },
+    {
+        "Id":"TopSelling2",
+        "image": "/images/product-img2.webp",
+        "title": "Speak 710 Portable Speaker for Music and Calls",
+        "price":"$336.51",
+        "lessprice":"",
+        "review" : "(8k)",
+        "rate":"6.3"
+    },
+    {
+        "Id":"TopSelling3",
+        "image": "/images/product-img3.webp",
+        "title": "Blender Combo with Single Serve Cups",
+        "price":"$36",
+        "lessprice":"$60.21",
+        "review" : "(8k)",
+        "rate":"6.8"
+    },
+    {
+        "Id":"TopSelling4",
+        "image": "/images/product-img4.webp",
+        "title": "Foot Portable Mini Washing Machine, White",
+        "price":"$100.51",
+        "lessprice":"$120.21",
+        "review" : "(8k)",
+        "rate":"6.3"
+    },
+    {
+        "Id":"TopSelling5",
+        "image": "/images/product-img5.webp",
+        "title": "5G Unlocked Cell Phone 6.6″ Prism Dot Black 128GB",
+        "price":"$336.51",
+        "lessprice":"$600.21",
+        "review" : "(8k)",
+        "rate":"6.3"
+    }
+  ],
+
+  "onSale": [
+    {
+        "Id":"onSale1",
+        "image": "/images/product-img11.webp",
+        "title": "Sound Equipment",
+        "price":"$120.51",
+        "lessprice":"$200",
+        "review" : "(8k)",
+        "rate":"7.3"
+    },
+        {
+        "Id":"onSale2",
+        "image": "/images/product-img8.webp",
+        "title": "High-Speed HDMI",
+        "price":"$$99.00",
+        "lessprice":"",
+        "review" : "(8k)",
+        "rate":"7.3"
+    }, 
+    {
+        "Id":"onSale3",
+        "image": "/images/product-img10.webp",
+        "title": "Surveillance Camera",
+        "price":"$18.99",
+        "lessprice":"$32.99",
+        "review" : "(8k)",
+        "rate":"7.3"
+    },
+    {
+        "Id":"onSale4",
+        "image": "/images/short-product-img9.webp",
+        "title": "Classical Headphone",
+        "price":"$18.99",
+        "lessprice":"$32",
+        "review" : "(8k)",
+        "rate":"7.3"
+    },
+    {
+        "Id":"onSale5",
+        "image": "/images/product-img7.webp",
+        "title": "Audio Theaters",
+        "price":"$12.00",
+        "lessprice":"$20",
+        "review" : "(8k)",
+        "rate":"7.3"
+    }
+  ],
+    "TopRated": [
+    {
+        "Id":"TopRated1",
+        "image": "/images/top-rated-01.webp",
+        "title": "Webcam HD 720p",
+        "price":"$120.51",
+        "lessprice":"$200",
+        "review" : "(8k)",
+        "rate":"7.3"
+    },
+        {
+        "Id":"TopRated2",
+         "image": "/images/top-rated-03.webp",
+        "title": "Samsung Smart Phone",
+        "price":"$99.00",
+        "lessprice":"",
+        "review" : "(8k)",
+        "rate":"7.3"
+    }, 
+    {
+        "Id":"TopRated3",
+         "image": "/images/top-rated-04.webp",
+        "title": "Composite Product",
+        "price":"$64.99",
+        "lessprice":"",
+        "review" : "(8k)",
+        "rate":"7.3"
+    },
+    {
+        "Id":"TopRated4",
+        "image": "/images/top-rated-05.webp",
+        "title": "M5 Smart Monitor",
+        "price":"$100",
+        "lessprice":"$190",
+        "review" : "(8k)",
+        "rate":"7.3"
+    },
+    {
+        "Id":"TopRated5",
+        "image": "/images/category4.webp",
+        "title": "Edifier H840 Audiophile",
+        "price":"$60.00",
+        "lessprice":"$99.1  ",
+        "review" : "(8k)",
+        "rate":"7.3"
+    }
+  ]
+}

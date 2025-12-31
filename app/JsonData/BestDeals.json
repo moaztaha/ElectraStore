@@ -1,0 +1,55 @@
+[
+    {
+        "Id":"BestDeals1",
+        "image": "/images/product-img1.webp",
+        "title": "Speak 710 Portable Speaker for Music and Calls",
+        "price":"$471.48",
+        "lessprice":"$904.21",
+        "review" : "(5k)",
+        "ctg" : "Computer & Gaming",
+        "sold" :"18/35"
+    },
+
+        {
+        "Id":"BestDeals2",
+        "image": "/images/product-img2.webp",
+        "title": "Rustic Granite Gloves Robot Vacuum ZUSG4041 1600W",
+        "price":"$336.51",
+        "review" : "(10k)",
+        "ctg" : "Accessories",
+        "sold" :"18/35"
+    },
+
+        {
+        "Id":"BestDeals3",
+        "image": "/images/product-img3.webp",
+        "title": "Blender Combo with Single Serve",
+        "price":"$471.48",
+        "lessprice":"$904.21",
+        "review" : "(9k)",
+        "ctg" : "Home Appliances",
+        "sold" :"18/35"
+    },
+
+        {
+        "Id":"BestDeals4",
+        "image": "/images/product-img4.webp",
+        "title": "Foot Portable Mini Washing Machine, White",
+        "price":"$471.48",
+        "lessprice":"$904.21",
+        "review" : "(5k)",
+        "ctg" : "Computer & Gaming",
+        "sold" :"18/35"
+    },
+
+    {
+        "Id":"BestDeals5",
+        "image": "/images/product-img5.webp",
+        "title": "5G Unlocked Cell Phone 6.6″ Prism",
+        "price":"$471.48",
+        "lessprice":"$904.21",
+        "review" : "(1k)",
+        "ctg" : "Computer & Gaming",
+        "sold" :"18/35"
+    }
+]

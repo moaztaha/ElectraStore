@@ -1,0 +1,57 @@
+[
+    {
+        "Id":"Arrivals1",
+        "image": "/images/product-img16.webp",
+        "title": "Numkuda USB 2.0 Gamepad",
+        "price":"$19.99",
+        "lessprice":"$30.99",
+        "review" : "(5k)",
+        "sold" :"18/35",
+        "sale":"30%"
+    },
+
+        {
+        "Id":"Arrivals2",
+        "image": "/images/product-img17.webp",
+        "title": "Taylor Farms Broccoli Florets Fruits",
+        "price":"$24.99",
+        "lessprice":"$30.99",
+        "review" : "(17k)",
+        "sold" :"18/35",
+        "sale":"New"
+    },
+
+        {
+        "Id":"Arrivals3",
+        "image": "/images/product-img15.webp",
+        "title": "Polk Audio T30 Speaker",
+        "price":"$22.99",
+        "lessprice":"$32.99",
+        "review" : "(9k)",
+        "sold" :"18/35",
+        "sale":"50%"
+    },
+
+        {
+        "Id":"Arrivals4",
+        "image": "/images/product-img13.webp",
+        "title": "SoundBox Pro Portable",
+        "price":"$21.51",
+        "lessprice":"$23.90",
+        "review" : "(5k)",
+        "sold" :"18/35"
+
+        
+    },
+
+    {
+        "Id":"Arrivals5",
+        "image": "/images/category5.webp",
+        "title": "Smart 4k for Gaming",
+        "price":"$120.48",
+        "lessprice":"$180.21",
+        "review" : "(11k)",
+        "sold" :"18/35",
+        "sale":"50%"
+    }
+]

@@ -1,0 +1,53 @@
+[
+{
+        "Id":"HotDeals1",
+        "image": "/images/product-img12.webp",
+        "title": "Tropicana 100% Juice, Orange, No Pulp",
+        "price":"$20.99",
+        "lessprice":"$50.99",
+        "review" : "(17k)",
+        "sold" :"18/35",
+        "sale":"New"
+},
+
+        {
+        "Id":"HotDeals2",
+        "image": "/images/product-img14.webp",
+        "title": "Whole Grains and Seeds Organic Bread",
+        "price":"$32.99",
+        "review" : "(12k)",
+        "sold" :"22/40"
+
+},
+
+        {
+        "Id":"HotDeals3",
+        "image": "/images/product-img7.webp",
+        "title": "Tropicana 100% Juice, Orange, No Pulp",
+        "price":"$20.99 ",
+        "lessprice":"30.99",
+        "review" : "(9k)",
+        "sold" :"8/15",
+        "sale":"30%"
+},
+
+{
+        "Id":"HotDeals4",
+        "image": "/images/product-img18.webp",
+        "title": "Marcel’s Modern Pantry Almond Unsweetened",
+        "price":"$15.99",
+        "review" : "(5k)",
+        "sold" :"22/40",
+        "sale":"50%"
+},
+
+{
+        "Id":"HotDealsg5",
+        "image": "/images/top-rated-03.webp",
+        "title": "Samsung Smart Phone",
+        "price":"$$20.00",
+        "lessprice":"",
+        "review" : "(1k)",
+        "sold" :"18/35"
+}
+    ]

@@ -8,12 +8,23 @@
     "start": "next start"
   },
   "dependencies": {
+    "@clerk/nextjs": "^6.36.5",
+    "bootstrap-icons": "^1.13.1",
+    "countup": "^1.8.2",
+    "framer-motion": "^12.23.26",
+    "lucide-react": "^0.561.0",
     "next": "16.0.10",
-    "react": "19.2.1",
-    "react-dom": "19.2.1"
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-toastify": "^11.0.5",
+    "remixicon": "^4.7.0",
+    "swiper": "^12.0.3"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
-    "tailwindcss": "^4"
+    "@types/node": "25.0.3",
+    "@types/react": "19.2.7",
+    "tailwindcss": "^4",
+    "typescript": "5.9.3"
   }
 }
