@@ -10,7 +10,11 @@ import { Suspense } from "react";
 import Products from "./products/Products";
 import ProductDetails from "./productsDetails/ProductsDetails";
 
-export default function ShopPage() {
+// --- 1. هذا هو المكون الجديد الذي سنضعه في نفس الملف ---
+function MyShopData() {
+  const searchParams = useSearchParams();
+  const productId = searchParams.get("id");
+
   const AllProducts = [
     ...Arrivals,
     ...BestDeals,
@@ -22,19 +26,21 @@ export default function ShopPage() {
     ...(ShortProducts?.onSale || []),
     ...(ShortProducts?.TopRated || []),
   ];
-
-  const searchParams = useSearchParams();
-  const productId = searchParams.get("id");
-
   return (
     <>
-      <Suspense fallback={<div>Loading shop...</div>}>
-        {productId ? (
-          <ProductDetails id={productId} products={AllProducts} />
-        ) : (
-          <Products />
-        )}
-      </Suspense>
+      {productId ? (
+        <ProductDetails id={productId} products={AllProducts} />
+      ) : (
+        <Products />
+      )}
     </>
+  );
+}
+
+export default function ShopPage() {
+  return (
+    <Suspense fallback={<div className="py-20 text-center Unbounded font-bold">Loading...</div>}>
+      <MyShopData />
+    </Suspense>
   );
 }
