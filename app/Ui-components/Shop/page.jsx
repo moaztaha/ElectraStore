@@ -6,6 +6,7 @@ import HotDeals from "@/app/JsonData/HotDeals.json";
 import ShortProducts from "@/app/JsonData/ShortProducts.json";
 import TopSelling from "@/app/JsonData/TopSelling.json";
 import { useSearchParams } from "next/navigation";
+import { Suspense } from "react";
 import Products from "./products/Products";
 import ProductDetails from "./productsDetails/ProductsDetails";
 
@@ -27,11 +28,13 @@ export default function ShopPage() {
 
   return (
     <>
-      {productId ? (
-        <ProductDetails id={productId} products={AllProducts} />
-      ) : (
-        <Products /> 
-      )}
+      <Suspense fallback={<div>Loading shop...</div>}>
+        {productId ? (
+          <ProductDetails id={productId} products={AllProducts} />
+        ) : (
+          <Products />
+        )}
+      </Suspense>
     </>
   );
 }
